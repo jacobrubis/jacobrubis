@@ -33,7 +33,7 @@ a:hover { text-decoration-thickness: 2px; }
 .identity { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 34px; align-items: center; padding-block: 39px 41px; }
 .identity h1 { font: 500 clamp(3.15rem, 6.3vw, 5.2rem)/.98 Georgia, serif; letter-spacing: -.063em; }
 .identity-contact { border-left: 1px solid #3e4e65; padding-left: 26px; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 17px; }
-.headshot { display: block; width: 96px; height: 96px; object-fit: cover; object-position: center; border-radius: 50%; }
+.headshot { display: block; width: 136px; height: 136px; object-fit: cover; object-position: center; border-radius: 50%; }
 .contact-panel { display: grid; gap: 9px; }
 .identity-contact address { display: grid; gap: 5px; color: #ecf3fe; font-style: normal; font-size: .86rem; }
 .identity-contact a { color: inherit; text-decoration: none; }
@@ -87,7 +87,6 @@ main { min-height: 52vh; }
 .bar b { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); color: var(--ink); font-size: .84rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
 .month-summary { display: grid; justify-items: center; gap: 2px; padding-top: 7px; font-variant-numeric: tabular-nums; }
 .month { font-size: .84rem; color: var(--muted); }
-.month-pipeline { font-size: .92rem; }
 .month-quota { font-size: .82rem; color: var(--blue); font-weight: 650; }
 
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 22px; }
@@ -162,7 +161,7 @@ footer { border-top: 1px solid var(--line); padding-block: 16px 25px; color: var
   .wrap { width: calc(100% - 32px); }
   .identity { grid-template-columns: 1fr; padding-block: 26px 22px; gap: 16px; }
   .identity-contact { border-left: 0; border-top: 1px solid #3e4e65; padding: 13px 0 0; gap: 12px; align-items: start; }
-  .headshot { width: 64px; height: 64px; }
+  .headshot { width: 92px; height: 92px; }
   .tablist { gap: clamp(11px, 3.5vw, 20px); }
   .tablist a { font-size: .85rem; min-height: 47px; }
   .panel { padding-block: 23px 36px; }
@@ -275,27 +274,24 @@ footer { border-top: 1px solid var(--line); padding-block: 16px 25px; color: var
           <p>Prospect and partner meetings I sourced, shown for full months only.</p>
         </figcaption>
         <div class="bar-plot" aria-label="Monthly meetings sourced">
-          <div class="bar-group" role="img" aria-label="August: 16 meetings, $1.20M in pipeline, 103% of quota">
+          <div class="bar-group" role="img" aria-label="August: 16 meetings, 103% of quota">
             <div class="bar-track" aria-hidden="true"><span class="bar prospect" style="--height:64%"><b>16</b></span></div>
             <div class="month-summary" aria-hidden="true">
               <span class="month">Aug</span>
-              <strong class="month-pipeline">$1.20M</strong>
               <span class="month-quota">103% quota</span>
             </div>
           </div>
-          <div class="bar-group" role="img" aria-label="September: 18 meetings, $1.015M in pipeline, 118% of quota">
+          <div class="bar-group" role="img" aria-label="September: 18 meetings, 118% of quota">
             <div class="bar-track" aria-hidden="true"><span class="bar prospect" style="--height:72%"><b>18</b></span></div>
             <div class="month-summary" aria-hidden="true">
               <span class="month">Sep</span>
-              <strong class="month-pipeline">$1.015M</strong>
               <span class="month-quota">118% quota</span>
             </div>
           </div>
-          <div class="bar-group" role="img" aria-label="October: 14 meetings, $1.445M in pipeline, 100% of quota">
+          <div class="bar-group" role="img" aria-label="October: 14 meetings, 100% of quota">
             <div class="bar-track" aria-hidden="true"><span class="bar prospect" style="--height:56%"><b>14</b></span></div>
             <div class="month-summary" aria-hidden="true">
               <span class="month">Oct</span>
-              <strong class="month-pipeline">$1.445M</strong>
               <span class="month-quota">100% quota</span>
             </div>
           </div>
