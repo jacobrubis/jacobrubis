@@ -166,7 +166,10 @@ footer { border-top: 1px solid var(--line); padding-block: 16px 25px; color: var
   .tablist a { font-size: .85rem; min-height: 47px; }
   .panel { padding-block: 23px 36px; }
   .echelon, .meeting-chart { padding: 13px 11px; }
-  .metrics dt, .metrics small { font-size: .75rem; }
+  .metrics { grid-template-columns: minmax(0, 1fr); }
+  .metrics > div:nth-child(2) { border-top: 1px solid var(--line); }
+  .metrics > div:nth-child(even) { padding-left: 0; border-left: 0; }
+  .metrics dt, .metrics small { font-size: .8rem; }
   .metrics dd { font-size: clamp(1.45rem, 6vw, 2rem); }
   .bar-group { grid-template-rows: 134px auto; }
   .grid, .certificate { grid-template-columns: 1fr; }
@@ -262,9 +265,9 @@ footer { border-top: 1px solid var(--line); padding-block: 16px 25px; color: var
         <h3 id="echelon-metrics-title">Echelon AI results</h3>
         <p class="tenure-note">Results cover my full tenure, including partial months.</p>
         <dl class="metrics">
-          <div><dt>Total pipeline credited</dt><dd>$4.74M</dd></div>
-          <div><dt>Pipeline from partner introductions</dt><dd>$1.58M</dd><small>Both pipeline figures include about $350K in additional referral credit.</small></div>
-          <div><dt>Closed won revenue</dt><dd>$350K</dd><small>From a partner introduction</small></div>
+          <div><dt>Total pipeline created</dt><dd>$4.74M</dd><small>$4.39M sourced + $350K closed won</small></div>
+          <div><dt>Pipeline from partners I introduced</dt><dd>$1.58M</dd><small>9 customer introductions from these partners.<br>$1.23M sourced + $350K closed won.</small></div>
+          <div><dt>Closed won revenue</dt><dd>$350K</dd><small>From a partner I introduced</small></div>
           <div><dt>Average sourced deal value</dt><dd>$118.8K</dd></div>
         </dl>
       </section>
